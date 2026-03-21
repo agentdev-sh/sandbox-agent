@@ -22,7 +22,7 @@
     "dockerode": "^4.0.9",
     "drizzle-kit": "^0.31.8",
     "drizzle-orm": "^0.44.5",
-    "hono": "^4.11.9",
+    "hono": "^4.12.7",
     "pino": "^10.3.1",
     "rivetkit": "https://pkg.pr.new/rivet-dev/rivet/rivetkit@791500a",
     "sandbox-agent": "workspace:*",
