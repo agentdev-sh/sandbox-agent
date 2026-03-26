@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@cloudflare/sandbox": "latest",
-    "hono": "^4.12.2",
+    "hono": "^4.12.7",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "sandbox-agent": "workspace:*"
