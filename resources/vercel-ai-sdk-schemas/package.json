@@ -10,7 +10,7 @@
   "dependencies": {
     "ts-json-schema-generator": "^2.4.0",
     "typescript": "^5.7.0",
-    "tar": "^7.0.0",
+    "tar": "^7.5.11",
     "semver": "^7.6.3"
   },
   "devDependencies": {
