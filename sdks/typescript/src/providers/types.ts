@@ -40,6 +40,12 @@ export interface SandboxProvider {
   getFetch?(sandboxId: string): Promise<typeof globalThis.fetch>;
 
   /**
+   * Return a browser-ready Inspector URL for this sandbox.
+   * When omitted, the SDK falls back to `${getUrl()}/ui/`.
+   */
+  getInspectorUrl?(sandboxId: string, baseUrl?: string): Promise<string>;
+
+  /**
    * Ensure the sandbox-agent server process is running inside the sandbox.
    * Called during health-wait after consecutive failures, and before
    * reconnecting to an existing sandbox. Implementations should be
@@ -47,4 +53,11 @@ export interface SandboxProvider {
    * (e.g. the duplicate process exits on port conflict).
    */
   ensureServer?(sandboxId: string): Promise<void>;
+
+  /**
+   * Default working directory for sessions when the caller does not specify
+   * one. Remote providers should set this to a path that exists inside the
+   * sandbox (e.g. '/home/user'). When omitted, falls back to process.cwd().
+   */
+  defaultCwd?: string;
 }

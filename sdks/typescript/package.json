@@ -1,6 +1,6 @@
 {
   "name": "sandbox-agent",
-  "version": "0.5.0-rc.1",
+  "version": "0.4.2",
   "description": "Universal API for automatic coding agents in sandboxes. Supports Claude Code, Codex, OpenCode, and Amp.",
   "license": "Apache-2.0",
   "repository": {
@@ -27,6 +27,10 @@
       "types": "./dist/providers/daytona.d.ts",
       "import": "./dist/providers/daytona.js"
     },
+    "./agentcomputer": {
+      "types": "./dist/providers/agentcomputer.d.ts",
+      "import": "./dist/providers/agentcomputer.js"
+    },
     "./docker": {
       "types": "./dist/providers/docker.d.ts",
       "import": "./dist/providers/docker.js"
@@ -46,12 +50,17 @@
     "./computesdk": {
       "types": "./dist/providers/computesdk.d.ts",
       "import": "./dist/providers/computesdk.js"
+    },
+    "./sprites": {
+      "types": "./dist/providers/sprites.d.ts",
+      "import": "./dist/providers/sprites.js"
     }
   },
   "peerDependencies": {
     "@cloudflare/sandbox": ">=0.1.0",
     "@daytonaio/sdk": ">=0.12.0",
     "@e2b/code-interpreter": ">=1.0.0",
+    "@fly/sprites": ">=0.0.1",
     "@vercel/sandbox": ">=0.1.0",
     "dockerode": ">=4.0.0",
     "get-port": ">=7.0.0",
@@ -66,6 +75,9 @@
       "optional": true
     },
     "@e2b/code-interpreter": {
+      "optional": true
+    },
+    "@fly/sprites": {
       "optional": true
     },
     "@vercel/sandbox": {
@@ -104,6 +116,7 @@
     "@cloudflare/sandbox": ">=0.1.0",
     "@daytonaio/sdk": ">=0.12.0",
     "@e2b/code-interpreter": ">=1.0.0",
+    "@fly/sprites": ">=0.0.1",
     "@types/dockerode": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/ws": "^8.18.1",
