@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@cloudflare/sandbox": "latest",
-    "hono": "^4.12.2",
+    "hono": "^4.12.21",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "sandbox-agent": "workspace:*"
@@ -22,7 +22,7 @@
     "@types/react-dom": "^19.1.0",
     "@vitejs/plugin-react": "^4.5.0",
     "typescript": "latest",
-    "vite": "^6.2.0",
+    "vite": "^6.4.2",
     "vitest": "^3.0.0",
     "wrangler": "latest"
   }
