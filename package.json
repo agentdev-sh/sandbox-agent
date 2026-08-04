@@ -16,7 +16,7 @@
     "lefthook": "^2.1.3",
     "turbo": "^2.4.0",
     "typescript": "^5.9.2",
-    "vitest": "^3.0.0"
+    "vitest": "^4.1.10"
   },
   "pnpm": {
     "overrides": {
